@@ -4,10 +4,10 @@
 Summary:    Simple ruby build program with capabilities similar to make
 Name:       rubygem-rake
 Version:    13.0.6
-Release:    2
+Release:    3
 License:    MIT
 Group:      Development/Ruby
-URL:        https://rake.rubyforge.org/
+URL:        https://github.com/ruby/rake
 Source0:    http://rubygems.org/downloads/rake-%{version}.gem
 BuildArch:  noarch
 BuildRequires: rubygems
